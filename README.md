@@ -73,7 +73,7 @@ const roemercountry = {
 <a href="mailto:rvroemer@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-<a href="https://drive.google.com/file/d/1mGCkLMhAFvFN-etnsAwh3DTWVv7sFSXz/view?usp=sharing" target="_blank">
+<a href="https://roemercountry.com/" target="_blank">
   <img src="https://img.shields.io/badge/📄_Resume-A855F7?style=for-the-badge" alt="Resume"/>
 </a>
 
