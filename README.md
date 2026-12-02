@@ -36,7 +36,8 @@
 ```javascript
 const roemercountry = {
     pronouns: "he" | "him",
-    location: "Cagayan de Oro 🇵🇭",
+    location: "South Africa <img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/0949b6e8-572d-4a81-93e2-38e95ca8fd5a" />
+",
     education: {
         degree: "BS Information Technology",
         university: "USTP",
