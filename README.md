@@ -10,8 +10,8 @@
   <img src="https://komarev.com/ghpvc/?username=roemercountry&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/roemercountry?label=Followers&style=for-the-badge&color=blueviolet" alt="Followers"/>
   <img src="https://img.shields.io/github/stars/roemercountry?label=Total%20Stars&style=for-the-badge&color=blueviolet" alt="Stars"/>
-  <a href="https://user-badge.committers.top/philippines/roemercountry">
-    <img src="https://user-badge.committers.top/philippines/roemercountry.svg" alt="Top Committers Badge" />
+  <a href="https://user-badge.committers.top/south_africa/roemercountry">
+    <img src="https://user-badge.committers.top/south_africa/roemercountry.svg" alt="Top Committers Badge" />
   </a>
 </p>
 
