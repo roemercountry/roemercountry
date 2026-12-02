@@ -70,7 +70,7 @@ const roemercountry = {
 <a href="https://discord.gg/fhHTqs3BAg" target="_blank">
   <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
 </a>
-<a href="mailto:rvroemer@gmail.com">
+<a href="mailto:roemercountry@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 <a href="https://roemercountry.com/" target="_blank">
