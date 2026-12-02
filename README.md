@@ -36,7 +36,8 @@
 ```javascript
 const roemercountry = {
     pronouns: "he" | "him",
-    location: "South Africa <img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/0949b6e8-572d-4a81-93e2-38e95ca8fd5a" />
+    location: "South Africa  <img width="700" height="800" alt="image" src="https://github.com/user-attachments/assets/7624759c-09fb-47bb-8829-aff6ba9cf8a9" />
+/>
 ",
     education: {
         degree: "BS Information Technology",
