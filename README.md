@@ -1,5 +1,4 @@
 <div align="center">
-  <a href="https://github.com/users/roemercountry/projects/3" target="_blank">
 <!-- Animated Header with SVG -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,11,20&height=200&section=header&text=Roemer&fontSize=50&fontColor=00c2cb&animation=twinkling&fontAlignY=35&desc=roemercountry%20%7C%20Web%20Developer%20%7C%20Student%20Leader&descAlignY=55&descSize=18"/>
 
@@ -53,7 +52,7 @@ const roemercountry = {
 <br clear="right"/>
 
 ---
-
+https://github.com/users/roemercountry/projects/3
 ## 🌐 Connect With Me
 
 <div align="center">
