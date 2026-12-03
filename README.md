@@ -58,7 +58,7 @@ const roemercountry = {
 
 <div align="center">
 
-<a href="[https://linkedin.com/in/john-lemar-gonzales-28011b28b/](https://orcid.org/0009-0005-6669-2008)](https://orcid.org/0009-0005-6669-2008)](https://orcid.org/0009-0005-6669-2008)" target="_blank">
+<a href="[https://linkedin.com/in/john-lemar-gonzales-28011b28b/](https://orcid.org/0009-0005-6669-2008)" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="https://twitter.com/roemercountry" target="_blank">
